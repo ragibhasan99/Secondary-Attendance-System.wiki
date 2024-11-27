@@ -1,9 +1,9 @@
-Date/Location: 05-Aug-2020, Discord
+Date/Location: 7:00PM, 05-Aug-2020, Discord
 
 Information Updates/Reminders
 =============================
 
-The next 6-8 weeks, we are going to work on a project.
+The next 1 weeks, we are going to work on a project.
 Everyone should be able to use git, github wiki’s, Trello, Slack.
 
 Decisions Needed
