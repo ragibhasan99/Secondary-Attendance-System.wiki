@@ -1,4 +1,4 @@
-Date/Location: 7:00PM, 05-Aug-2020, Discord
+Date/Location: 7:00PM, 27-Nov-2020, Discord
 
 Information Updates/Reminders
 =============================
