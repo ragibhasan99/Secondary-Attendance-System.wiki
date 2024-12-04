@@ -145,6 +145,19 @@ Use template literals for string interpolation instead of string concatenation.
 ```
 const greeting = `Hello, ${name}!`;
 ```
+## Asynchronous Code
+Use Promises and async/await: Use async and await for handling asynchronous operations instead of callbacks or .then()/.catch().
+```
+async function fetchData() {
+    try {
+        const response = await fetch('https://api.example.com');
+        const data = await response.json();
+        return data;
+    } catch (error) {
+        console.error(error);
+    }
+}
+```
 
 
 
